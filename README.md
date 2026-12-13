@@ -24,7 +24,7 @@ A Java Swing animated login screen built with `Graphics2D` and `javax.swing.Time
 
 
 
-\# Project Structure
+\## Project Structure
 
 
 
